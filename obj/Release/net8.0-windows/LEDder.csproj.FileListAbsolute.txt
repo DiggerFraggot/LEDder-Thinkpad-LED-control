@@ -1,0 +1,14 @@
+C:\ledapp\bin\Release\net8.0-windows\LEDder.exe
+C:\ledapp\bin\Release\net8.0-windows\LEDder.deps.json
+C:\ledapp\bin\Release\net8.0-windows\LEDder.runtimeconfig.json
+C:\ledapp\bin\Release\net8.0-windows\LEDder.dll
+C:\ledapp\bin\Release\net8.0-windows\LEDder.pdb
+C:\ledapp\obj\Release\net8.0-windows\LEDder.GeneratedMSBuildEditorConfig.editorconfig
+C:\ledapp\obj\Release\net8.0-windows\LEDder.AssemblyInfoInputs.cache
+C:\ledapp\obj\Release\net8.0-windows\LEDder.AssemblyInfo.cs
+C:\ledapp\obj\Release\net8.0-windows\LEDder.csproj.CoreCompileInputs.cache
+C:\ledapp\obj\Release\net8.0-windows\LEDder.dll
+C:\ledapp\obj\Release\net8.0-windows\refint\LEDder.dll
+C:\ledapp\obj\Release\net8.0-windows\LEDder.pdb
+C:\ledapp\obj\Release\net8.0-windows\LEDder.genruntimeconfig.cache
+C:\ledapp\obj\Release\net8.0-windows\ref\LEDder.dll

@@ -1,0 +1,14 @@
+C:\ledapp\bin\Release\net8.0-windows\ThinkPadLedControl.exe
+C:\ledapp\bin\Release\net8.0-windows\ThinkPadLedControl.deps.json
+C:\ledapp\bin\Release\net8.0-windows\ThinkPadLedControl.runtimeconfig.json
+C:\ledapp\bin\Release\net8.0-windows\ThinkPadLedControl.dll
+C:\ledapp\bin\Release\net8.0-windows\ThinkPadLedControl.pdb
+C:\ledapp\obj\Release\net8.0-windows\ThinkPadLedControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\ledapp\obj\Release\net8.0-windows\ThinkPadLedControl.AssemblyInfoInputs.cache
+C:\ledapp\obj\Release\net8.0-windows\ThinkPadLedControl.AssemblyInfo.cs
+C:\ledapp\obj\Release\net8.0-windows\ThinkPadLedControl.csproj.CoreCompileInputs.cache
+C:\ledapp\obj\Release\net8.0-windows\ThinkPadLedControl.dll
+C:\ledapp\obj\Release\net8.0-windows\refint\ThinkPadLedControl.dll
+C:\ledapp\obj\Release\net8.0-windows\ThinkPadLedControl.pdb
+C:\ledapp\obj\Release\net8.0-windows\ThinkPadLedControl.genruntimeconfig.cache
+C:\ledapp\obj\Release\net8.0-windows\ref\ThinkPadLedControl.dll

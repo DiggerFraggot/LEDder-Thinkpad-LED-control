@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>LEDder</AssemblyName>
+    <RootNamespace>LEDder</RootNamespace>
+    <ApplicationIcon />
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="WinRing0x64.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="WinRing0x64.sys" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
